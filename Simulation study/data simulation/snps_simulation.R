@@ -153,7 +153,7 @@ length(unique(colnames(genodata)))
 genodata_centered <- scale(genodata,center = T,scale = F)
 ################################################################################
 
-
+save.image(file="snps_simulation.RData")
 
 
 

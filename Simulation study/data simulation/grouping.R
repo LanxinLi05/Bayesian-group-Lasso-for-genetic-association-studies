@@ -1,3 +1,5 @@
+load("snps_simulation.RData")
+
 ########### grouping: take each gene as a group, split large gene (p>200) ########
 gene_gp_info <- cbind(1:47,all_gene_info)
 colnames(gene_gp_info) <- c("gp_index","gene_index","group_loci","mg")
@@ -127,3 +129,4 @@ gp_info$"col_start" <- c(1,cumsum(gp_info$mg)[1:59]+1)
 gp_info$"col_end" <- cumsum(gp_info$mg)
 ###################################################################
 
+save.image(file="snps_simulation.RData")

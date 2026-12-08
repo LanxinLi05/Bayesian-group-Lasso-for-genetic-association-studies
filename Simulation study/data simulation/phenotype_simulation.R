@@ -1,3 +1,5 @@
+load("snps_simulation.RData")
+
 ###################### set association #############################
 # select associated groups #
 set.seed(3721)
@@ -33,4 +35,8 @@ asso_snps <- asso_snps_inreps[,ii]
 beta_simu <- 3
 phenodata <- genodata_centered[,asso_snps]%*%rep(beta_simu,length(asso_snps))+rnorm(1e3)
 phenodata <- scale(phenodata)
+####################
+
+save(genodata,genodata_centered,gp_info,asso_snps_inreps,file="geno_gp_info.RData")
+
 
