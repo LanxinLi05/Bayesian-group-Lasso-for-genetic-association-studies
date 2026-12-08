@@ -1,0 +1,2 @@
+maxt.R is used to find the maximum temperature t_1 for the ladder
+tl.R is used to fill the ladder between [1,t_1]
