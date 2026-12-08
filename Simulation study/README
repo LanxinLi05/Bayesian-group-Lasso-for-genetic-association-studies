@@ -1,2 +1,3 @@
 This is the simulation study being presented in Section 4.2 Data split-and-merge of the manuscript. 
 We gave examples of implementing BGL-EMC and BGL-GSAM with K=60 in the strong effect-size scenario at a single replication here.
+We also gave an example of implementing the MC algorithm for the post-hoc sampling of coefficients and other parameters of interest. 
