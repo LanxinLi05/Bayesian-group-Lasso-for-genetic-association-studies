@@ -37,6 +37,6 @@ phenodata <- genodata_centered[,asso_snps]%*%rep(beta_simu,length(asso_snps))+rn
 phenodata <- scale(phenodata)
 ####################
 
-save(genodata,genodata_centered,gp_info,asso_snps_inreps,file="geno_gp_info.RData")
+save(phenodata,genodata,genodata_centered,gp_info,asso_snps_inreps,file="geno_gp_info.RData")
 
 
