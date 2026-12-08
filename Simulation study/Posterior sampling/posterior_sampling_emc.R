@@ -63,3 +63,5 @@ assign("lt_draws_sta1",lt_draws)
 # GPIPs; burn-in=1:2000
 gpips <- apply(lt_draws_sta1[2001:20000,pos],2,mean)
 
+save(genodata_centered, gp_info, phenodata, lt_draws_sta1, file="pos_infer_info.RData")
+
